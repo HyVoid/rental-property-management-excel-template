@@ -71,7 +71,7 @@ This toolkit is engineered to capture the exact operational workflows of real es
 
 ## Quick Start Tutorial: Automate Your Rental Property Operations in 4 Steps
 
-Replace error-prone Google Sheets and static logbooks with an agile, four-step decision-support pipeline designed to streamline your daily property management workflow:
+Replace error-prone spreadsheets and static logbooks with an agile, four-step decision-support pipeline designed to streamline your daily property management workflow:
 
 ### Step 1: Configure Your Portfolio Parameters & Alert Thresholds
 Open the **Parameters** tab to establish your real estate portfolio baseline:
