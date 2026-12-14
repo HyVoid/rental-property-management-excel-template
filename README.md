@@ -311,7 +311,7 @@ This tool is maintained and improved through practical use and operator feedback
 
 - **Questions & workflow fit:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or calculation issue:** [Open the product issue form](https://github.com/HyVoid/rental-property-management-excel-template/issues) — Use the **Report a bug** issue form and include the workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+- **Report a bug or calculation issue:** [Open the product issue form](https://github.com/HyVoid/rental-property-management-excel-template/issues/new?template=bug-report.yml) — Use the **Report a bug** issue form and include the workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 ### Privacy & Data Handling Notice
