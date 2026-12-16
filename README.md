@@ -335,7 +335,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 If you manage residential properties, rental portfolios, or field turnover teams, these adjacent toolkits follow the same single-source-of-truth Excel design philosophy:
 
-- **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — Calculate the true total cost of residential property ownership by integrating mortgage, utilities, maintenance, and capital improvements.
+- **[homeowner-management](https://github.com/HyVoid/homeowner-management)** — Calculate the true total cost of residential property ownership by integrating mortgage, utilities, maintenance, and capital improvements.
 - **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Categorize community association transactions and generate budget variance reports for HOA financial management.
 - **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast maintenance or operations crew demand and staffing gaps across a 12-month horizon when schedules shift and overlap.
 
